@@ -1,0 +1,21 @@
+[  {
+    "question": "Solve for $x$: $2x^2 - 8 = 0$",
+    "options": ["$x = \\pm 1$", "$x = \\pm 2$", "$x = \\pm 4$", "$x = 2$"],
+    "answer": "$x = \\pm 2$"
+  },
+  {
+    "question": "What is $\\frac{d}{dx}(x^3)$?",
+    "options": ["$x^2$", "$2x^2$", "$3x^2$", "$3x^3$"],
+    "answer": "$3x^2$"
+  },
+  {
+    "question": "What is $\\int_0^1 x \\, dx$?",
+    "options": ["$\\frac{1}{4}$", "$\\frac{1}{2}$", "$1$", "$2$"],
+    "answer": "$\\frac{1}{2}$"
+  },
+  {
+    "question": "What is $e^0$?",
+    "options": ["0", "1", "$e$", "undefined"],
+    "answer": "1"
+  }
+]

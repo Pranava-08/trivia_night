@@ -1,0 +1,314 @@
+[
+  {
+    "question": "If $m\\tan(x - 30°) = n\\tan(x + 120°)$, find $\\cos 2x$ in terms of $m$ and $n$.",
+    "answer": "(m+n)/(2*(m-n))"
+  },
+  {
+    "question": "Find the value of $\\sin^{-1}\\left(\\sin\\dfrac{5\\pi}{4}\\right)$.",
+    "answer": "-pi/4"
+  },
+  {
+    "question": "Given $\\sin\\theta = \\dfrac{3}{5}$ and $\\theta$ is acute, find $\\cos\\left(\\sin^{-1}(\\sin\\theta)\\right)$.",
+    "answer": "4/5"
+  },
+  {
+    "question": "Find $\\tan^{-1}(0) + \\sin^{-1}\\!\\left(\\cos^{-1}\\!\\left(\\cos\\dfrac{\\sqrt{2}}{2}\\right)\\right)$.",
+    "answer": "pi/4"
+  },
+  {
+    "question": "Solve for $x \\in [0, 2\\pi)$: $\\sin(2x) = \\sin x$.",
+    "answer": "x = 0, pi, pi/3, 5pi/3"
+  },
+  {
+    "question": "Evaluate $\\cos\\left(\\tan^{-1}(7)\\right)$.",
+    "answer": "1/sqrt(50)"
+  },
+  {
+    "question": "Solve for $x$ in $0 \\le x < 2\\pi$: $2\\cos^2 x - 3\\sin x = 0$.",
+    "answer": "x = pi/6, 5pi/6"
+  },
+  {
+    "question": "Find the value of $\\dfrac{1 - \\cos 2x}{\\sin 2x}$ for $\\sin x \\neq 0,\\, \\cos x \\neq 0$.",
+    "answer": "tan(x)"
+  },
+  {
+    "question": "Given $0 < x < \\pi$ and $\\tan x = \\dfrac{3}{4}$, find $\\sin 2x$.",
+    "answer": "24/25"
+  },
+  {
+    "question": "Simplify $\\cos^{-1}(\\sin x)$ for $x \\in \\left[0,\\, \\dfrac{\\pi}{2}\\right]$.",
+    "answer": "pi/2 - x"
+  },
+  {
+    "question": "If $\\alpha = \\tan^{-1}(2)$ and $\\beta = \\tan^{-1}(3)$, both in $\\left(0, \\dfrac{\\pi}{2}\\right)$, find $\\alpha + \\beta$.",
+    "answer": "3*pi/4"
+  },
+  {
+    "question": "$\\tan^{-1}\\!\\left(\\dfrac{1}{2}\\right) + \\tan^{-1}\\!\\left(\\dfrac{1}{3}\\right) = ?$",
+    "answer": "pi/4"
+  },
+  {
+    "question": "Find $\\dfrac{d}{dx}\\sin^{-1}(\\cos x)$ for $0 < x < \\pi$.",
+    "answer": "-1"
+  },
+  {
+    "question": "An engineer models a rotating antenna: $x = 5\\cos(\\omega t)$, $y = 3\\sin(\\omega t)$. At $x = 2.5$, $y = \\dfrac{3\\sqrt{3}}{2}$, find the principal value of $t$ in terms of $\\omega$.",
+    "answer": "pi/(3*omega)"
+  },
+  {
+    "question": "Find the principal value of $\\cot^{-1}(-\\sqrt{3})$.",
+    "answer": "5*pi/6"
+  },
+  {
+    "question": "If $\\cos^{-1} x + \\cos^{-1} y + \\cos^{-1} z = 3\\pi$, find $x + y + z$.",
+    "answer": "-3"
+  },
+  {
+    "question": "If $\\sin^{-1} x + \\sin^{-1} y = \\dfrac{\\pi}{2}$, find $x^2 + y^2$.",
+    "answer": "1"
+  },
+  {
+    "question": "Find the value of $\\dfrac{1 - \\tan^2 2x}{1 + \\tan^2 2x}$.",
+    "answer": "cos(4*x)"
+  },
+  {
+    "question": "If $\\sec\\theta - \\tan\\theta = 2$, find $\\sec\\theta + \\tan\\theta$.",
+    "answer": "1/2"
+  },
+  {
+    "question": "If $\\tan\\theta = \\dfrac{5}{13}$, find $\\sec\\theta$.",
+    "answer": "sqrt(194)/13"
+  },
+  {
+    "question": "Find the value of $\\sin^2 60° + \\cos^2 60°$.",
+    "answer": "1"
+  },
+  {
+    "question": "If $\\tan\\theta = 1$, find $\\sin 2\\theta$.",
+    "answer": "1"
+  },
+  {
+    "question": "Evaluate $\\dfrac{\\sin 60°}{\\cos 180°}$.",
+    "answer": "-sqrt(3)/2"
+  },
+  {
+    "question": "Simplify $\\dfrac{1 - \\cos 2x}{2}$.",
+    "answer": "sin(x)**2"
+  },
+  {
+    "question": "Simplify $\\dfrac{\\cos x}{1 + \\sin x} + \\dfrac{\\cos x}{1 - \\sin x}$.",
+    "answer": "2/cos(x)"
+  },
+  {
+    "question": "If $\\sin x + \\cos x = 1$, find $\\sin 2x$.",
+    "answer": "0"
+  },
+  {
+    "question": "Given $\\theta = \\tan^{-1}\\!\\left(\\dfrac{3}{4}\\right)$, find $\\cos\\theta$.",
+    "answer": "4/5"
+  },
+  {
+    "question": "Find $\\sin\\!\\left(\\cos^{-1}\\!\\left(\\dfrac{3}{5}\\right)\\right)$.",
+    "answer": "4/5"
+  },
+  {
+    "question": "Evaluate $\\tan\\!\\left(\\dfrac{\\pi}{4} - \\tan^{-1}(1)\\right)$.",
+    "answer": "0"
+  },
+  {
+    "question": "Find $\\sin^{-1}\\!\\left(\\dfrac{1}{\\sqrt{2}}\\right) - \\cos^{-1}(-1)$.",
+    "answer": "-3*pi/4"
+  },
+  {
+    "question": "Find $\\sin^{-1}\\!\\left(\\dfrac{3}{5}\\right) + \\cos^{-1}\\!\\left(\\dfrac{4}{5}\\right)$.",
+    "answer": "2*asin(3/5)"
+  },
+  {
+    "question": "Find $\\cos\\!\\left(\\sin^{-1}\\!\\left(\\dfrac{5}{13}\\right)\\right)$.",
+    "answer": "12/13"
+  },
+  {
+    "question": "If $\\sin\\theta = \\cos\\theta$, find $\\cos 2\\theta$.",
+    "answer": "0"
+  },
+  {
+    "question": "Simplify $\\dfrac{\\sin x}{1 + \\cos x} + \\dfrac{1 + \\cos x}{\\sin x}$.",
+    "answer": "2/sin(x)"
+  },
+  {
+    "question": "Find $\\cos\\!\\left(\\tan^{-1}\\!\\left(\\dfrac{5}{12}\\right)\\right)$.",
+    "answer": "12/13"
+  },
+  {
+    "question": "Find the value of $\\log_2 32$.",
+    "answer": "5"
+  },
+  {
+    "question": "Simplify $\\log_a 1$.",
+    "answer": "0"
+  },
+  {
+    "question": "Find $\\log_3 9 - \\log_3 3$.",
+    "answer": "1"
+  },
+  {
+    "question": "If $\\log_{10} x = 2$, find $x$.",
+    "answer": "100"
+  },
+  {
+    "question": "Find $\\log_{10}(0.01)$.",
+    "answer": "-2"
+  },
+  {
+    "question": "Find $\\log_2 4 + \\sin 30°$.",
+    "answer": "5/2"
+  },
+  {
+    "question": "Find $\\log_2(\\log_3 81)$.",
+    "answer": "2"
+  },
+  {
+    "question": "Find $\\log_5 125 - \\log_5\\!\\left(\\dfrac{1}{5}\\right)$.",
+    "answer": "4"
+  },
+  {
+    "question": "If $\\log x + \\log(4x) = 2$, find $x$.",
+    "answer": "5"
+  },
+  {
+    "question": "Find $\\log_2 16 \\times \\log_{16} 2$.",
+    "answer": "1"
+  },
+  {
+    "question": "Find $\\dfrac{\\log_3 9}{\\log_9 27}$.",
+    "answer": "3"
+  },
+  {
+    "question": "Find $\\log_5 20 - \\log_5 4$.",
+    "answer": "1"
+  },
+  {
+    "question": "Find $\\dfrac{1}{\\log_5 2} + \\dfrac{1}{\\log_2 5}$.",
+    "answer": "log(5,2) + log(2,5)"
+  },
+  {
+    "question": "Solve $\\log_3 x + \\log_3(x - 2) = 2$.",
+    "answer": "1 + sqrt(10)"
+  },
+  {
+    "question": "Find $\\log_4 6 \\times \\log_6 9 \\times \\log_9 16$.",
+    "answer": "2"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin 3x}{x}$.",
+    "answer": "3"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{1 - \\cos x}{x^2}$.",
+    "answer": "1/2"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} (1 + x)^{1/x}$.",
+    "answer": "E"
+  },
+  {
+    "question": "Find $\\dfrac{dy}{dx}$ for $y = \\ln(\\sin x)$ at $x = \\dfrac{\\pi}{4}$.",
+    "answer": "1"
+  },
+  {
+    "question": "Find the slope of the tangent to $y = x^2 - 4x + 5$ at $x = 3$.",
+    "answer": "2"
+  },
+  {
+    "question": "Differentiate $y = x^x$.",
+    "answer": "x**x*(1 + log(x))"
+  },
+  {
+    "question": "Find the area under $y = x$ from $x = 0$ to $x = 4$.",
+    "answer": "8"
+  },
+  {
+    "question": "Determine the direction of most rapid increase of $f(x,y) = x^2 + y^2$ at $(1,1)$.",
+    "answer": "<2,2>"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{e^{3x} - 1}{x}$.",
+    "answer": "3"
+  },
+  {
+    "question": "The position of a particle is $s(t) = t^3 - 6t^2 + 9t$. At $t = 2$, is the particle speeding up or slowing down?",
+    "answer": "neither"
+  },
+  {
+    "question": "Which function satisfies $\\dfrac{dy}{dx} = 6y$? (a) $e^{6x}$ (b) $e^{x/6}$ (c) $6e^x$",
+    "answer": "a"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to \\infty} \\dfrac{\\ln 2x}{x^2}$.",
+    "answer": "0"
+  },
+  {
+    "question": "A circle's radius is increasing at $2$ cm/s. How fast is its area increasing when $r = 5$ cm?",
+    "answer": "20*pi"
+  },
+  {
+    "question": "If $\\displaystyle\\int_1^3 f(x)\\,dx = 4$ and $\\displaystyle\\int_3^5 f(x)\\,dx = -2$, find $\\displaystyle\\int_1^5 2f(x)\\,dx$.",
+    "answer": "4"
+  },
+  {
+    "question": "Find $f_x$ for $f(x,y) = x^2 \\sin y + e^{xy}$.",
+    "answer": "2*x*sin(y) + y*exp(x*y)"
+  },
+  {
+    "question": "A rectangular garden is fenced on three sides against a house using 40 m of fencing. Find the maximum area.",
+    "answer": "200"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\int x\\, e^{2x}\\,dx$.",
+    "answer": "exp(2*x)/2*(x - 1/2) + C"
+  },
+  {
+    "question": "Find the speed of $\\vec{r}(t) = \\langle \\cos 2t,\\, \\sin 2t,\\, 3t \\rangle$ at $t = 0$.",
+    "answer": "sqrt(13)"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{e^x - 1 - x}{x^2}$.",
+    "answer": "1/2"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin 3x - \\sin x}{x \\cos x}$.",
+    "answer": "2"
+  },
+  {
+    "question": "Find the interval where $f(x) = 2x^3 - 9x^2 + 12x - 3$ is strictly decreasing.",
+    "answer": "(1,2)"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\int \\dfrac{\\ln x}{x}\\,dx$.",
+    "answer": "(log(x))**2/2 + C"
+  },
+  {
+    "question": "Find the area bounded by $y = \\sqrt{x}$, the $x$-axis, and $x = 4$.",
+    "answer": "16/3"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\int_0^3 |x^2 - 4|\\,dx$.",
+    "answer": "23/3"
+  },
+  {
+    "question": "Find $\\dfrac{d}{dx}\\displaystyle\\int_x^{x^2} \\cos(t^2)\\,dt$.",
+    "answer": "2*x*cos(x**4) - cos(x**2)"
+  },
+  {
+    "question": "Differentiate $y = x^{\\sin x}$.",
+    "answer": "x**sin(x)*(cos(x)*log(x) + sin(x)/x)"
+  },
+  {
+    "question": "Given $y = \\ln\\!\\left(x + \\sqrt{x^2 + 1}\\right)$, find $y'$.",
+    "answer": "1/sqrt(x**2 + 1)"
+  },
+  {
+    "question": "Find the slope of the normal to $y = \\ln x$ at $x = e$.",
+    "answer": "-E"
+  }
+]

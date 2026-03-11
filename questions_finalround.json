@@ -1,0 +1,31 @@
+[
+  {
+    "question": "What is $\\log_{10}(1000)$?",
+    "options": ["2", "3", "4", "10"],
+    "answer": "3"
+  },
+  {
+    "question": "What is $\\tan^{-1}(1)$ in degrees?",
+    "options": ["30°", "45°", "60°", "90°"],
+    "answer": "45°"
+  },
+  {
+    "question": "Simplify $\\frac{x^2 - 1}{x - 1}$",
+    "options": ["$x - 1$", "$x + 1$", "$x^2 + 1$", "$x$"],
+    "answer": "$x + 1$"
+  },
+  {
+    "question": "What is $\\sqrt{144} + \\sqrt{25}$?",
+    "options": ["13", "15", "17", "19"],
+    "answer": "17"
+  },
+  {
+    "question": "If $f(x) = x^2 + 3x$, what is $f(2)$?",
+    "options": ["8", "10", "12", "14"],
+    "answer": "10"
+  },
+  {
+    "question": "What is $\\sin(90°)$?",
+    "options": ["0", "0.5", "1", "$\\frac{\\sqrt{2}}{2}$"],
+    "answer": "1"
+  }]
