@@ -1,0 +1,206 @@
+[
+  {
+    "question": "If $m\\tan(x - 30°) = n\\tan(x + 120°)$, find $\\cos 2x$ in terms of $m$ and $n$.",
+    "answer": "(m+n)/(2*(m-n))"
+  },
+  {
+    "question": "Find the value of $\\sin^{-1}\\left(\\sin\\dfrac{5\\pi}{4}\\right)$.",
+    "answer": "-pi/4"
+  },
+  {
+    "question": "Given $\\sin\\theta = \\dfrac{3}{5}$ and $\\theta$ is acute, find $\\cos\\left(\\sin^{-1}(\\sin\\theta)\\right)$.",
+    "answer": "4/5"
+  },
+  {
+    "question": "Find $\\tan^{-1}(0) + \\sin^{-1}\\!\\left(\\cos^{-1}\\!\\left(\\cos\\dfrac{\\sqrt{2}}{2}\\right)\\right)$.",
+    "answer": "pi/4"
+  },
+  {
+    "question": "Evaluate $\\cos\\left(\\tan^{-1}(7)\\right)$.",
+    "answer": "1/sqrt(50)"
+  },
+
+  {
+    "question": "Find the value of $\\dfrac{1 - \\cos 2x}{\\sin 2x}$ for $\\sin x \\neq 0,\\, \\cos x \\neq 0$.",
+    "answer": "tan(x)"
+  },
+  {
+    "question": "Given $0 < x < \\pi$ and $\\tan x = \\dfrac{3}{4}$, find $\\sin 2x$.",
+    "answer": "24/25"
+  },
+  {
+    "question": "Simplify $\\cos^{-1}(\\sin x)$ for $x \\in \\left[0,\\, \\dfrac{\\pi}{2}\\right]$.",
+    "answer": "pi/2 - x"
+  },
+
+  {
+    "question": "$\\tan^{-1}\\!\\left(\\dfrac{1}{2}\\right) + \\tan^{-1}\\!\\left(\\dfrac{1}{3}\\right) = ?$",
+    "answer": "pi/4"
+  },
+
+
+  {
+    "question": "Find the principal value of $\\cot^{-1}(-\\sqrt{3})$.",
+    "answer": "5*pi/6"
+  },
+
+
+  {
+    "question": "If $\\sec\\theta - \\tan\\theta = 2$, find $\\sec\\theta + \\tan\\theta$.",
+    "answer": "1/2"
+  },
+  {
+    "question": "If $\\tan\\theta = \\dfrac{5}{13}$, find $\\sec\\theta$.",
+    "answer": "sqrt(194)/13"
+  },
+  {
+    "question": "Find the value of $\\sin^2 60° + \\cos^2 60°$.",
+    "answer": "1"
+  },
+  {
+    "question": "If $\\tan\\theta = 1$, find $\\sin 2\\theta$.",
+    "answer": "1"
+  },
+  {
+    "question": "Evaluate $\\dfrac{\\sin 60°}{\\cos 180°}$.",
+    "answer": "-sqrt(3)/2"
+  },
+  {
+    "question": "Simplify $\\dfrac{1 - \\cos 2x}{2}$.",
+    "answer": "sin(x)**2"
+  },
+
+
+  {
+    "question": "Given $\\theta = \\tan^{-1}\\!\\left(\\dfrac{3}{4}\\right)$, find $\\cos\\theta$.",
+    "answer": "4/5"
+  },
+  {
+    "question": "Find $\\sin\\!\\left(\\cos^{-1}\\!\\left(\\dfrac{3}{5}\\right)\\right)$.",
+    "answer": "4/5"
+  },
+  {
+    "question": "Evaluate $\\tan\\!\\left(\\dfrac{\\pi}{4} - \\tan^{-1}(1)\\right)$.",
+    "answer": "0"
+  },
+  {
+    "question": "Find $\\sin^{-1}\\!\\left(\\dfrac{1}{\\sqrt{2}}\\right) - \\cos^{-1}(-1)$.",
+    "answer": "-3*pi/4"
+  },
+  {
+    "question": "Find $\\sin^{-1}\\!\\left(\\dfrac{3}{5}\\right) + \\cos^{-1}\\!\\left(\\dfrac{4}{5}\\right)$.",
+    "answer": "2*asin(3/5)"
+  },
+
+  {
+    "question": "If $\\sin\\theta = \\cos\\theta$, find $\\cos 2\\theta$.",
+    "answer": "0"
+  },
+
+
+  {
+    "question": "Find the value of $\\log_2 32$.",
+    "answer": "5"
+  },
+  {
+    "question": "Simplify $\\log_a 1$.",
+    "answer": "0"
+  },
+
+  {
+    "question": "If $\\log_{10} x = 2$, find $x$.",
+    "answer": "100"
+  },
+  {
+    "question": "Find $\\log_{10}(0.01)$.",
+    "answer": "-2"
+  },
+  {
+    "question": "Find $\\log_2 4 + \\sin 30°$.",
+    "answer": "5/2"
+  },
+  {
+    "question": "Find $\\log_2(\\log_3 81)$.",
+    "answer": "2"
+  },
+
+
+  {
+    "question": "Find $\\log_2 16 \\times \\log_{16} 2$.",
+    "answer": "1"
+  },
+
+
+
+  {
+    "question": "Find $\\log_4 6 \\times \\log_6 9 \\times \\log_9 16$.",
+    "answer": "2"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{\\sin 3x}{x}$.",
+    "answer": "3"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{1 - \\cos x}{x^2}$.",
+    "answer": "1/2"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} (1 + x)^{1/x}$.",
+    "answer": "E"
+  },
+  {
+    "question": "Find $\\dfrac{dy}{dx}$ for $y = \\ln(\\sin x)$ at $x = \\dfrac{\\pi}{4}$.",
+    "answer": "1"
+  },
+  {
+    "question": "Find the slope of the tangent to $y = x^2 - 4x + 5$ at $x = 3$.",
+    "answer": "2"
+  },
+
+  {
+    "question": "Find the area under $y = x$ from $x = 0$ to $x = 4$.",
+    "answer": "8"
+  },
+
+  {
+    "question": "Evaluate $\\displaystyle\\lim_{x \\to 0} \\dfrac{e^{3x} - 1}{x}$.",
+    "answer": "3"
+  },
+
+
+
+  {
+    "question": "A circle's radius is increasing at $2$ cm/s. How fast is its area increasing when $r = 5$ cm?",
+    "answer": "20*pi"
+  },
+  {
+    "question": "If $\\displaystyle\\int_1^3 f(x)\\,dx = 4$ and $\\displaystyle\\int_3^5 f(x)\\,dx = -2$, find $\\displaystyle\\int_1^5 2f(x)\\,dx$.",
+    "answer": "4"
+  },
+
+
+
+  {
+    "question": "Find the speed of $\\vec{r}(t) = \\langle \\cos 2t,\\, \\sin 2t,\\, 3t \\rangle$ at $t = 0$.",
+    "answer": "sqrt(13)"
+  },
+
+
+  {
+    "question": "Find the interval where $f(x) = 2x^3 - 9x^2 + 12x - 3$ is strictly decreasing.",
+    "answer": "(1,2)"
+  },
+  {
+    "question": "Evaluate $\\displaystyle\\int \\dfrac{\\ln x}{x}\\,dx$.",
+    "answer": "(log(x))**2/2 + C"
+  },
+
+
+
+
+
+  {
+    "question": "Find the slope of the normal to $y = \\ln x$ at $x = e$.",
+    "answer": "-E"
+  }
+]

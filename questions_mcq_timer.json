@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Let $A = \\{(x,y) : x^2 + y^2 = 25\\}$ and $B = \\{(x,y) : x^2 + 9y^2 = 144\\}$. Then $A \\cap B$ consists of",
+    "options": ["2 points", "3 points", "4 points", "Infinitely many points"],
+    "answer": "4 points"
+  },
+  {
+    "question": "Let $R$ be a relation on $\\{1,2,3,4\\} \\times \\{1,2,3,4\\}$ given by $(a,b)R(c,d)$ if $ad = bc$. Then $R$ is",
+    "options": ["Reflexive and transitive", "An equivalence relation", "Symmetric but not transitive", "Antisymmetric"],
+    "answer": "An equivalence relation"
+  },
+  {
+    "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = x^3 - x$. If $y \\in \\mathbb{R}$, the number of solutions of $f(x) = y$ is",
+    "options": ["Always 1", "Always 3", "1 or 3 depending on $y$", "0, 1, or 3 depending on $y$"],
+    "answer": "1 or 3 depending on $y$"
+  },
+  {
+    "question": "Let $S = \\{t \\in \\mathbb{R} : 9t^2 + 4t - 7 = 0\\}$. The total number of distinct real functions from $S$ to $\\mathbb{R}$ is",
+    "options": ["1", "2", "3", "4"],
+    "answer": "Infinitely many points"
+  },
+  {
+    "question": "Let $A = \\{1,2,3,4\\}$. The number of bijections $f: A \\to A$ such that $f(1) = 1$ is",
+    "options": ["2", "3!", "4!", "6"],
+    "answer": "3!"
+  },
+  {
+    "question": "Let $f: [-1,1] \\to \\mathbb{R}$ be $f(x) = \\sin^{-1}x$. Then $f$ is",
+    "options": ["One-one", "Onto", "Bijective", "Neither one-one nor onto"],
+    "answer": "One-one"
+  },
+  {
+    "question": "If $f,g: \\mathbb{R} \\to \\mathbb{R}$ are differentiable functions such that $f'(x) = g(x)$ and $g'(x) = f(x)$ for all $x \\in \\mathbb{R}$, and $f(0) = 1 = g(0)$, then $f^2(x) - g^2(x) =$ ",
+    "options": ["1", "2", "$x^2+1$", "$2\\cos x$"],
+    "answer": "1"
+  },
+  {
+    "question": "Let $A = \\{n \\in \\mathbb{N} : n < 10\\}$. How many elements does the power set $P(A)$ have?",
+    "options": ["512", "1024", "256", "128"],
+    "answer": "512"
+  },
+  {
+    "question": "Let $R = \\{(x,y) \\in \\mathbb{R}^2 : y = x^2\\}$. Then $R$ is",
+    "options": ["Reflexive", "Symmetric", "Transitive", "An equivalence relation"],
+    "answer": "Reflexive"
+  },
+  {
+    "question": "The function $f: [0,3] \\to [1,29]$ defined by $f(x) = 2x^2 - 5x + 27$ is",
+    "options": ["One-one", "Onto", "Both one-one and onto", "Neither one-one nor onto"],
+    "answer": "Onto"
+  },
+  {
+    "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be $f(x) = x^2 - 2x + 3$. The minimum value of $f(x) - x$ is",
+    "options": ["2", "3", "1", "0"],
+    "answer": "1"
+  },
+  {
+    "question": "If $f(x+y) = f(x)f(y)$ for all $x,y \\in \\mathbb{R}$ and $f$ is continuous at 0, then $f$ is",
+    "options": ["$e^{kx}$ for some constant $k$", "A constant function", "$x^k$ for some $k$", "$\\sin x$ or $\\cos x$"],
+    "answer": "$e^{kx}$ for some constant $k$"
+  },
+  {
+    "question": "Let $A = \\{1,2,3\\}$, $B = \\{a,b\\}$. The number of onto functions from $A$ to $B$ is",
+    "options": ["2", "4", "6", "8"],
+    "answer": "6"
+  },
+  {
+    "question": "Let $f,g: [0,1] \\to \\mathbb{R}$ be continuous functions with $f(0) = g(0) = 1$ and $f(1) = g(1) = e$. If $f \\le g$ on $(0,1)$, then",
+    "options": ["$f(x) \\le g(x)$ for all $x \\in [0,1]$ ", "$f(x) = g(x)$ for all $x \\in [0,1]$ ", "Not necessarily true", "$f'(x) \\le g'(x)$"],
+    "answer": "$f(x) \\le g(x)$ for all $x \\in [0,1]$ "
+  },
+  {
+    "question": "The domain of the function $f(x) = \\frac{1}{\\sqrt{|x|-x}}$ is",
+    "options": ["(-1,1)", "[-1,1]", "(0,1)", "(-\\infty, 0)"],
+    "answer": "(-\\infty, 0)"
+  },
+  {
+    "question": "The distance between $A(2,-1,3)$ and $B(5,3,-1)$ is",
+    "options": ["5", "6", "$\\sqrt{41}$", "$\\sqrt{33}$"],
+    "answer": "$\\sqrt{41}$"
+  },
+  {
+    "question": "The direction ratios of a line are $2,-3,6$. A possible set of direction cosines of the line is",
+    "options": ["$2/7, -3/7, 6/7$", "$2/7, 3/7, 6/7$", "$2/7, -3/7, -6/7$", "$1/7, -3/7, 6/7$"],
+    "answer": "$2/7, -3/7, 6/7$"
+  },
+  {
+    "question": "A line makes equal angles with the positive axes. Its direction cosines are",
+    "options": ["$(1, 0, 0)$", "$1/\\sqrt{3}, 1/\\sqrt{3}, 1/\\sqrt{3}$", "$(1, 1, 1)$", "$1/2, 1/2, 1/2$"],
+    "answer": "$1/\\sqrt{3}, 1/\\sqrt{3}, 1/\\sqrt{3}$"
+  },
+  {
+    "question": "The points $A(1,2,3)$, $B(4,5,6)$, and $C(7,8,9)$ are",
+    "options": ["Collinear", "Vertices of an equilateral triangle", "Vertices of a right triangle", "None of these"],
+    "answer": "Collinear"
+  },
+  {
+    "question": "The point dividing the segment joining $A(1,-2,3)$ and $B(5,4,-1)$ internally in the ratio $2:3$ is",
+    "options": ["$(13/5, 2/5, 7/5)$", "$(7/5, 2/5, 11/5)$", "$(3, 1, 1)$", "$(9/5, 0, 5/5)$"],
+    "answer": "$(13/5, 2/5, 7/5)$"
+  },
+  {
+    "question": "The equation of the sphere with center $C(2,-1,3)$ and radius 5 is",
+    "options": ["$(x-2)^2+(y+1)^2+(z-3)^2=25$", "$(x+2)^2+(y-1)^2+(z+3)^2=25$", "$x^2+y^2+z^2+4x-2y+6z-25=0$", "$x^2+y^2+z^2-4x+2y-6z+25=0$"],
+    "answer": "$(x-2)^2+(y+1)^2+(z-3)^2=25$"
+  },
+  {
+    "question": "The center and radius of the sphere $x^2+y^2+z^2-4x+6y-8z+5=0$ are",
+    "options": ["$(2,-3,4), \\sqrt{30}$", "$(2,-3,4), \\sqrt{24}$", "$(2,-3,4), 5$", "$(2,-3,4), \\sqrt{20}$"],
+    "answer": "$(2,-3,4), \\sqrt{24}$"
+  },
+  {
+    "question": "The line through $P(3,4,5)$ parallel to $\\langle 2,-1,3 \\rangle$ has vector equation",
+    "options": ["$r = \\langle 3,4,5 \\rangle + \\lambda \\langle 2,-1,3 \\rangle$", "$r = \\langle 2,-1,3 \\rangle + \\lambda \\langle 3,4,5 \\rangle$", "$r = \\langle 3,4,5 \\rangle + \\lambda \\langle -2,1,-3 \\rangle$", "$r = \\lambda \\langle 3,4,5 \\rangle$"],
+    "answer": "$r = \\langle 3,4,5 \\rangle + \\lambda \\langle 2,-1,3 \\rangle$"
+  },
+  {
+    "question": "The Cartesian equation of the line joining $A(1,2,3)$ and $B(4,-1,5)$ is",
+    "options": ["$\\frac{x-1}{3} = \\frac{y-2}{-3} = \\frac{z-3}{2}$", "$\\frac{x-1}{3} = \\frac{y-2}{3} = \\frac{z-3}{2}$", "$\\frac{x-4}{3} = \\frac{y+1}{-3} = \\frac{z-5}{2}$", "$\\frac{x-1}{-3} = \\frac{y-2}{3} = \\frac{z-3}{-2}$"],
+    "answer": "$\\frac{x-1}{3} = \\frac{y-2}{-3} = \\frac{z-3}{2}$"
+  },
+  {
+    "question": "A line has parametric equations $x=1+2t, y=-3+4t, z=5-t$. Its symmetric form is",
+    "options": ["$\\frac{x-1}{2} = \\frac{y+3}{4} = \\frac{z-5}{-1}$", "$\\frac{x+1}{2} = \\frac{y-3}{4} = \\frac{z+5}{1}$", "$\\frac{x-1}{-2} = \\frac{y+3}{4} = \\frac{z-5}{1}$", "$\\frac{x}{2} = \\frac{y}{4} = \\frac{z}{-1}$"],
+    "answer": "$\\frac{x-1}{2} = \\frac{y+3}{4} = \\frac{z-5}{-1}$"
+  },
+  {
+    "question": "The vector equation of the plane passing through $(1,-2,3)$ and normal to $\\langle 2,3,-1 \\rangle$ is",
+    "options": ["$r \\cdot \\langle 2,3,-1 \\rangle = 1$", "$(r-\\langle 1,-2,3 \\rangle) \\cdot \\langle 2,3,-1 \\rangle = 0$", "$(r+\\langle 1,-2,3 \\rangle) \\cdot \\langle 2,3,-1 \\rangle = 0$", "$r \\cdot \\langle 2,3,-1 \\rangle = 0$"],
+    "answer": "$(r-\\langle 1,-2,3 \\rangle) \\cdot \\langle 2,3,-1 \\rangle = 0$"
+  },
+  {
+    "question": "The Cartesian equation of the plane passing through $(2,-1,4)$ and perpendicular to $\\frac{x-1}{2} = \\frac{y+3}{-1} = \\frac{z-2}{4}$ is",
+    "options": ["$2x-y+4z-20=0$", "$2x-y+4z-16=0$", "$2x-y+4z-21=0$", "$2x-y+4z+15=0$"],
+    "answer": "$2x-y+4z-21=0$"
+  },
+  {
+    "question": "The plane passing through the points $(1,0,0)$, $(0,1,0)$, and $(0,0,1)$ has equation",
+    "options": ["$x+y+z=1$", "$x+y+z=0$", "$x+y+z=3$", "$x+y-z=1$"],
+    "answer": "$x+y+z=1$"
+  },
+  {
+    "question": "The distance of $P(3,-2,5)$ from the plane $2x-3y+6z-7=0$ is",
+    "options": ["$35/7$", "$25/7$", "$49/7$", "$31/7$"],
+    "answer": "$35/7$"
+  },
+  {
+    "question": "The distance between the planes $2x-2y+4z+5=0$ and $2x-2y+4z-3=0$ is",
+    "options": ["$8/\\sqrt{24}$", "$2/\\sqrt{24}$", "$8/24$", "$2/24$"],
+    "answer": "$8/\\sqrt{24}$"
+  },
+  {
+    "question": "The angle $\\theta$ between the lines $\\frac{x-1}{2} = \\frac{y+2}{-1} = \\frac{z}{2}$ and $\\frac{x}{1} = \\frac{y-1}{2} = \\frac{z+3}{-2}$ satisfies",
+    "options": ["$\\cos \\theta = 4/9$", "$\\cos \\theta = 2/9$", "$\\cos \\theta = 1/9$", "$\\cos \\theta = 0$"],
+    "answer": "$\\cos \\theta = 4/9$"
+  },
+  {
+    "question": "The angle between planes $x+2y-2z+3=0$ and $2x-y+4z-5=0$ is given by",
+    "options": ["$\\cos \\theta = 8/(3\\sqrt{21})$", "$\\cos \\theta = 4/(3\\sqrt{21})$", "$\\cos \\theta = 2/(3\\sqrt{21})$", "$\\cos \\theta = 10/(3\\sqrt{21})$"],
+    "answer": "$\\cos \\theta = 8/(3\\sqrt{21})$"
+  },
+  {
+    "question": "The lines $\\frac{x-1}{2} = \\frac{y}{-1} = \\frac{z+1}{3}$ and $\\frac{x+2}{4} = \\frac{y-1}{-2} = \\frac{z}{6}$ are",
+    "options": ["Parallel", "Intersecting", "Skew", "Coincident"],
+    "answer": "Parallel"
+  },
+  {
+    "question": "If $r = \\langle 1,2,3 \\rangle + \\lambda \\langle 1,-1,2 \\rangle$ and $r = \\langle 2,-1,1 \\rangle + \\mu \\langle 2,1,-1 \\rangle$, the shortest distance formula is",
+    "options": ["$\\frac{|(b_2-b_1) \\cdot (d_1 \\times d_2)|}{|d_1 \\times d_2|}$", "$|(b_2-b_1) \\cdot (d_1 \\times d_2)|$", "$\\frac{|d_1 \\times d_2|}{|(b_2-b_1) \\cdot (d_1 \\times d_2)|}$", "None of these"],
+    "answer": "$\\frac{|(b_2-b_1) \\cdot (d_1 \\times d_2)|}{|d_1 \\times d_2|}$"
+  },
+  {
+    "question": "The foot of the perpendicular from $P(3,1,-2)$ to the plane $x-2y+2z+4=0$ lies on the line",
+    "options": ["$r = \\langle 3,1,-2 \\rangle + \\lambda \\langle 1,-2,2 \\rangle$", "$r = \\langle 3,1,-2 \\rangle + \\lambda \\langle -1,2,-2 \\rangle$", "$r = \\lambda \\langle 1,-2,2 \\rangle$", "$r = \\langle 3,1,-2 \\rangle$"],
+    "answer": "$r = \\langle 3,1,-2 \\rangle + \\lambda \\langle 1,-2,2 \\rangle$"
+  },
+  {
+    "question": "The line $\\frac{x-1}{2} = \\frac{y+1}{-1} = \\frac{z}{3}$ and the plane $2x-y+z-3=0$ intersect at",
+    "options": ["$(1,-1,0)$", "$(1,1,0)$", "$(1,-1,3)$", "$(0,-1,0)$"],
+    "answer": "$(1,-1,0)$"
+  },
+  {
+    "question": "The locus of a point equidistant from $A(1,2,3)$ and $B(-1,0,1)$ is",
+    "options": ["A line", "A sphere", "A plane", "A pair of planes"],
+    "answer": "A plane"
+  },
+  {
+    "question": "A plane is at a distance 7 from the origin and has normal vector $3i+5j-6k$. Its equation is",
+    "options": ["$\\frac{3x+5y-6z}{\\sqrt{70}} = 7$", "$\\frac{3x+5y-6z}{7} = \\sqrt{70}$", "$3x+5y-6z=7$", "$3x+5y-6z=7\\sqrt{70}$"],
+    "answer": "$\\frac{3x+5y-6z}{\\sqrt{70}} = 7$"
+  },
+  {
+    "question": "The line of intersection of planes $x+2y+3z-4=0$ and $2x-y+z+1=0$ passes through",
+    "options": ["The origin", "Parallel to x-axis", "$(1,0,1)$", "None of these"],
+    "answer": "None of these"
+  },
+  {
+    "question": "A line passes through $(1,2,3)$ and is perpendicular to $x-y+2z-5=0$. It meets the plane $x+2y+z=6$ at",
+    "options": ["$(1,2,3)$", "$(2,1,2)$", "$(0,0,0)$", "$(2,2,0)$"],
+    "answer": "$(2,2,0)$"
+  },
+  {
+    "question": "Find the integral $\\int_0^{\\pi/2} \\sin^6 \\theta \\, d\\theta$",
+    "options": ["$5\\pi/32$", "$3\\pi/16$", "$\\pi/8$", "$5\\pi/64$"],
+    "answer": "$5\\pi/32$"
+  },
+  {
+    "question": "Evaluate $Beta(2, 3)$",
+    "options": ["$1/6$", "$1/12$", "$1/24$", "$1/3$"],
+    "answer": "$1/12$"
+  },
+  {
+    "question": "Evaluate $\\int_0^{\\infty} x^4 e^{-x} \\, dx$",
+    "options": ["$12$", "$24$", "$120$", "$6$"],
+    "answer": "$24$"
+  },
+  {
+    "question": "Evaluate $\\int_0^1 (1 - x)^2 \\, dx$",
+    "options": ["$1/2$", "$1/3$", "$1/4$", "$1$"],
+    "answer": "$1/3$"
+  },
+  {
+    "question": "Evaluate $\\int_0^1 x^{1/2}(1 - x)^{1/2} \\, dx$",
+    "options": ["$\\pi/2$", "$\\pi/4$", "$\\pi/8$", "$\\pi/16$"],
+    "answer": "$\\pi/8$"
+  },
+  {
+    "question": "If $f(x, y) = x^2 y + 3xy^2$, find the partial derivative $f_x$.",
+    "options": ["$2xy + 3y^2$", "$x^2 + 6xy$", "$2x + 6y$", "$x^2 y + 6xy$"],
+    "answer": "$2xy + 3y^2$"
+  },
+  {
+    "question": "Find the partial derivative $f_y$ for $f(x, y) = \\ln(x^2 + y^2)$.",
+    "options": ["$2x/(x^2 + y^2)$", "$2y/(x^2 + y^2)$", "$1/(x^2 + y^2)$", "$y/(x^2 + y^2)$"],
+    "answer": "$2y/(x^2 + y^2)$"
+  },
+  {
+    "question": "If $z = x^2 y + y^3$, $x = t^2$, $y = t$. Find $dz/dt$.",
+    "options": ["$5t^4 + 3t^2$", "$4t^4 + 3t^2$", "$3t^4 + 5t^2$", "$5t^4 + t^2$"],
+    "answer": "$5t^4 + 3t^2$"
+  },
+  {
+    "question": "Given $x^2 + y^2 + xy = 7$. Find $dy/dx$.",
+    "options": ["$-(2x + y)/(2y + x)$", "$(2x + y)/(2y + x)$", "$-(x + 2y)/(y + 2x)$", "$-(2x + y)/(y + x)$"],
+    "answer": "$-(2x + y)/(2y + x)$"
+  },
+  {
+    "question": "If $u = x^2 + y^2$, find $\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2}$.",
+    "options": ["$2$", "$4$", "$0$", "$x+y$"],
+    "answer": "$4$"
+  },
+  {
+    "question": "Two dice are thrown. Find probability that the sum is 8.",
+    "options": ["$4/36$", "$5/36$", "$6/36$", "$1/6$"],
+    "answer": "$5/36$"
+  },
+  {
+    "question": "One card is drawn from a deck. Find the probability it is red or a king.",
+    "options": ["$1/2$", "$7/13$", "$15/26$", "$8/13$"],
+    "answer": "$7/13$"
+  },
+  {
+    "question": "If $P(A)=1/2$, $P(B)=1/3$, and $P(A \\cap B)=1/6$, find $P(A|B)$.",
+    "options": ["$1/2$", "$1/3$", "$1/6$", "$2/3$"],
+    "answer": "$1/2$"
+  },
+  {
+    "question": "Events $A$ and $B$ are independent, $P(A)=0.4, P(B)=0.5$. Find $P(A \\cap B)$.",
+    "options": ["$0.9$", "$0.1$", "$0.2$", "$0.25$"],
+    "answer": "$0.2$"
+  },
+  {
+    "question": "Find the mean of the data: 10, 20, 30, 40.",
+    "options": ["$20$", "$25$", "$30$", "$100$"],
+    "answer": "$25$"
+  },
+  {
+    "question": "Find the variance of the data: 2, 4, 6, 8.",
+    "options": ["$4$", "$5$", "$2.5$", "$20$"],
+    "answer": "$5$"
+  },
+  {
+    "question": "If variance = 16, find the standard deviation.",
+    "options": ["$8$", "$4$", "$256$", "$2$"],
+    "answer": "$4$"
+  },
+  {
+    "question": "Find the coefficient of variation if mean=50 and SD=5.",
+    "options": ["$5\\%$", "$10\\%$", "$15\\%$", "$20\\%$"],
+    "answer": "$10\\%$"
+  },
+  {
+    "question": "For a binomial distribution with $n=5$ and $p=0.4$, find the mean.",
+    "options": ["$2$", "$3$", "$2.5$", "$1.5$"],
+    "answer": "$2$"
+  },
+  {
+    "question": "Find the median of the data: 4, 8, 10, 12.",
+    "options": ["$8$", "$10$", "$9$", "$8.5$"],
+    "answer": "$9$"
+  }
+]

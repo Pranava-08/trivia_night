@@ -1,0 +1,177 @@
+[
+  {
+    "question": "How many 4-digit numbers using digits 1–9 have digits in strictly increasing order?",
+    "options": ["126", "6561", "3024", "495"],
+    "answer": "126"
+  },
+  {
+    "question": "The number of ways of selecting 3 students from 5 boys and 4 girls such that at least one girl is selected is",
+    "options": ["60", "70", "74", "84"],
+    "answer": "74"
+  },
+  {
+    "question": "The number of distinct arrangements of the word MATHEMATICS is",
+    "options": ["11!/(3 * 2!)", "11!/(2!*2!*2!)", "11!/(2*2*2)", "11!/(3!*2!*2!)"],
+    "answer": "11!/(2!*2!*2!)"
+  },
+  {
+    "question": "Number of ways to arrange digits 1-5 such that 1 and 2 are never together",
+    "options": ["48", "120", "72", "96"],
+    "answer": "72"
+  },
+  {
+    "question": "The number of ways to distribute 5 identical balls into 3 distinct boxes such that no box is empty",
+    "options": ["3", "10", "15", "6"],
+    "answer": "6"
+  },
+  {
+    "question": "Number of 6-digit numbers formed using digits 1–9 without repetition",
+    "options": ["9C3", "9P6", "9!", "6!"],
+    "answer": "9P6"
+  },
+  {
+    "question": "Number of ways to select a committee of 3 from 8 people",
+    "options": ["336", "56", "28", "18"],
+    "answer": "56"
+  },
+  {
+    "question": "Number of ways to arrange 7 books on a shelf if 3 particular books must always remain together",
+    "options": ["5!×3!", "7!", "4!×3!", "6!×3!"],
+    "answer": "5!×3!"
+  },
+  {
+    "question": "Group A consists of 7 boys and 3 girls, while group B consists of 6 boys and 5 girls. The number of ways in which 4 boys and 4 girls can be invited for a picnic if 5 of them must be from group A and the remaining 3 from group B, is equal to",
+    "options": ["8575", "8925", "9100", "8750"],
+    "answer": "8925"
+  },
+  {
+    "question": "From all the English alphabets, five letters are chosen and are arranged in alphabetical order. The total number of ways, in which the middle letter is ‘M’ is",
+    "options": ["4356", "6084", "5148", "14950"],
+    "answer": "5148"
+  },
+  {
+    "question": "The number of words, which can be formed using all the letters of the word “DAUGHTER”, so that all vowels never come together is",
+    "options": ["37000", "35000", "34000", "36000"],
+    "answer": "36000"
+  },
+  {
+    "question": "In a group of 3 girls and 4 boys, there are two boys B1 and B2. The number of ways, in which these girls and boys can stand together in a queue such that all the girls stand together, all the boys stand together, but B1 and B2 are not adjacent to each other, is",
+    "options": ["72", "144", "120", "96"],
+    "answer": "144"
+  },
+  {
+    "question": "The number of different 5 digit numbers greater than 50,000 that can be formed using the digits 0,1,2,3,4,5,6,7 such that the sum of their first and last digits should not be more than 8, is",
+    "options": ["4607", "5720", "4608", "5719"],
+    "answer": "4608"
+  },
+  {
+    "question": "Let P be the set of seven digit numbers with sum of their digits equal to 11. If the numbers in P are formed by using the digits 1, 2, and 3 only, then the number of elements in the set P is",
+    "options": ["161", "158", "164", "173"],
+    "answer": "161"
+  },
+  {
+    "question": "Let S be the set of all the words that can be formed by arranging all the letters of the word GARDEN. From the set S, one word is selected at random. The probability that the selected word will not have any vowels in alphabetical order is",
+    "options": ["1/3", "1/2", "1/4", "2/3"],
+    "answer": "1/2"
+  },
+  {
+    "question": "Let A be a $3 \times 3$ real matrix such that $A^2(A-2I) - 4(A-I) = O$. If $A^5 = \\alpha A^2 + \beta A + \\gamma I$, then $\\alpha + \beta + \\gamma$ is equal to",
+    "options": ["4", "20", "76", "12"],
+    "answer": "12"
+  },
+  {
+    "question": "If the system of linear equations $3x + y + Qz = 3$, $2x + Py - z = -3$, $x + 2y + z = 4$ has infinitely many solutions, then the value of $22Q - 9P$ is",
+    "options": ["49", "37", "43", "31"],
+    "answer": "31"
+  },
+  {
+    "question": "If the system of equations $2x + Ay + 3z = 5$, $3x + 2y - z = 7$, $4x + 5y + Bz = 9$ has infinitely many solutions, then $(A^2 + B^2)$ is equal to",
+    "options": ["30", "18", "26", "22"],
+    "answer": "26"
+  },
+  {
+    "question": "The number of singular matrices of order $2 \times 2$, whose elements are from the set {2, 3, 6, 9} is",
+    "options": ["36", "64", "256", "10"],
+    "answer": "36"
+  },
+  {
+    "question": "Let $A = [a_{ij}]$ be a matrix of order $3 \times 3$ with $a_{ij} = (\\sqrt{2})^{i+j}$. If the sum of all the elements in the third row of $A^2$ is $P + Q\\sqrt{2}$, $Q \\in \\mathbb{Z}$, then $P+Q$ is",
+    "options": ["168", "280", "210", "224"],
+    "answer": "224"
+  },
+  {
+    "question": "If the system of equations $x + 2y - 3z = 2$, $2x + Py + 5z = 5$, $14x + 3y + Qz = 33$ has infinitely many solutions, then $P+Q$ is equal to",
+    "options": ["11", "10", "13", "12"],
+    "answer": "12"
+  },
+  {
+    "question": "If the system of linear equation $x + y + 2z = 6$, $2x + 3y + az = a+1$, $-x - 3y + bz = 2b$ has infinitely many solutions, then $7a+3b$ is equal to",
+    "options": ["22", "16", "12", "9"],
+    "answer": "16"
+  },
+  {
+    "question": "The system of equations $x + y + z = 6$, $x + 2y + 5z = 9$, $x + 5y + Az = B$ has no solution if",
+    "options": ["A = 17, B ≠ 18", "A ≠ 17, B ≠ 18", "A = 15, B ≠ 17", "A = 17, B = 18"],
+    "answer": "A = 17, B ≠ 18"
+  },
+  {
+    "question": "Determinant of a matrix changes sign when",
+    "options": ["two rows are multiplied by a non-zero scalar", "two rows are interchanged", "two rows are added to a non-zero scalar", "never"],
+    "answer": "two rows are interchanged"
+  },
+  {
+    "question": "An orthogonal matrix is",
+    "options": ["a square matrix A satisfying $A^T A = I$", "a square matrix A satisfying $A^T = A$", "a matrix A whose rows are perpendicular to each other", "a matrix A satisfying $\\det(A) = 1$"],
+    "answer": "a square matrix A satisfying $A^T A = I$"
+  },
+  {
+    "question": "Which of the following is not a valid criterion for similar triangles?",
+    "options": ["AAA", "SAS", "SSA", "AA"],
+    "answer": "SSA"
+  },
+  {
+    "question": "If two angles of one triangle and two angles of another triangle are equal, the triangles are",
+    "options": ["similar", "congruent", "different", "cannot conclude"],
+    "answer": "similar"
+  },
+  {
+    "question": "The ratio of the areas of two similar triangles is equal to",
+    "options": ["ratio of corresponding sides", "square of the ratio of corresponding sides", "cube of the ratio of corresponding sides", "ratio of corresponding angles"],
+    "answer": "square of the ratio of corresponding sides"
+  },
+  {
+    "question": "If the ratio of corresponding sides of two similar triangles is $2 : 3$, the ratio of their areas is",
+    "options": ["2:3", "8:27", "4:9", "3:2"],
+    "answer": "4:9"
+  },
+  {
+    "question": "If areas of two similar triangles are in ratio $9 : 16$, ratio of corresponding medians is",
+    "options": ["9:16", "16:9", "81:256", "3:4"],
+    "answer": "3:4"
+  },
+  {
+    "question": "Two similar triangles have side ratio $k : 1$. Ratio of their altitudes is",
+    "options": ["$k^2 : 1$", "$\\sqrt{k} : 1$", "$k : 1$", "$1 : k$"],
+    "answer": "k : 1"
+  },
+  {
+    "question": "If corresponding sides of two triangles are proportional but one angle is different, triangles are",
+    "options": ["similar", "congruent", "not similar", "right triangles"],
+    "answer": "not similar"
+  },
+  {
+    "question": "Two right triangles have equal hypotenuse and equal area. They are",
+    "options": ["congruent", "similar", "not related", "mirror images only"],
+    "answer": "congruent"
+  },
+  {
+    "question": "If altitudes of two similar triangles are in ratio $5 : 7$, ratio of areas is",
+    "options": ["5 : 7", "25 : 49", "35 : 1", "$\\sqrt{5} : \\sqrt{7}$"],
+    "answer": "25 : 49"
+  },
+  {
+    "question": "Which of the following statements is incorrect?",
+    "options": ["All congruent triangles are similar", "All similar triangles have proportional corresponding sides", "All similar triangles are congruent", "Corresponding angles of similar triangles are equal"],
+    "answer": "All similar triangles are congruent"
+  }
+]
